@@ -1,0 +1,7 @@
+1. Launch a DataBricks cluster with 1 worker node and be sure to enable SSH access
+2. SSH into the cluster
+3. Clone this repository with the command `git clone --recursive https://github.com/50onRed/xgboost.git`
+4. Update apt with `sudo apt-get update`
+5. Install cmake and pip3 `sudo apt-get install -y python3-pip cmake`
+6. cd into the xgboost folder
+7. Run `make pippack`
